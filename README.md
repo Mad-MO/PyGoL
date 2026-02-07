@@ -14,7 +14,13 @@ A very basic python implementation for Conway's "Game of Life".
 Run in Terminal via
 
 ```BASH
-#> ./PyGoL.py
+#> python3 pygol.py
+````
+
+If you made the file executable (Mac or Linux), you can also run it directly via
+
+```BASH
+#> ./pygol.py
 ````
 
 The program uses Tkinter for the GUI. Therefore this should run on most basic Python Installations.
