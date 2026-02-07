@@ -11,11 +11,20 @@ A very basic python implementation for Conway's "Game of Life".
 
 ## Usage
 
-Run via "./PyGoL.py".
+Run in Terminal via
+
+```BASH
+#> ./PyGoL.py
+````
+
+The program uses Tkinter for the GUI. Therefore this should run on most basic Python Installations.
+But on Mac OS using brew you have to install it manually:
+
+```BASH
+#> brew install python3 python-tk
+````
 
 ## Background
-
-The program uses Tkinter for the GUI. Therefore this should run on any basic Python Installation.
 
 <https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life>
 
