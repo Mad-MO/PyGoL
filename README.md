@@ -1,5 +1,7 @@
 
-# PyGoL (Python Game of Life)
+# PyGoL
+
+Python Game of Life
 
 ## Description
 
