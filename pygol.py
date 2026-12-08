@@ -197,6 +197,13 @@ def life():
 
 
 
+# Quit function
+def quit():
+  window.quit() # Quit the Tkinter main loop
+  exit(0)
+
+
+
 # Create a Tkinter window
 window = tk.Tk()
 window.title("Game of Life")
